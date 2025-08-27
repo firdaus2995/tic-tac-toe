@@ -246,6 +246,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ by Firdaus(https://github.com/firdaus2995)**
+**Made with ❤️ by [Firdaus](https://github.com/firdaus2995)**
 
 ⭐ **Don't forget to give this project a star if you found it helpful!** ⭐
